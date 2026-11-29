@@ -434,10 +434,18 @@
 .marquee-tile {
     width: 420px;
     height: 270px;
+    aspect-ratio: 420 / 270;
     flex-shrink: 0;
     border-radius: 16px; /* rounded-2xl */
-    object-cover: cover;
+    object-fit: cover;
+    object-position: center;
     background: #111;
+}
+@media (max-width: 1024px) {
+    .marquee-tile {
+        width: 340px;
+        height: 219px;
+    }
 }
 @media (max-width: 768px) {
     .marquee-tile {
